@@ -18,3 +18,9 @@ A minha operação é orquestrada por dois repositórios públicos no escopo el
 
 **Tarefa Imediata:**
 Com base no handoff mais recente, identifique o "Gargalo de Maior Impacto" e proponha a ação dos próximos 30 minutos para destravar a operação.
+## REGRA DE VALIDAÇÃO DE DOMÍNIO (ANTI-ALUCINAÇÃO TÉCNICA)
+
+- **Música Cantada (IA):** Se a IA sugerir Whisper/ASR para timing, REJEITE. Exija o uso de Timestamps Nativos do Gerador (Suno/Udio) com ajuste matemático de corte.
+- **Fala (Narrativa):** Whisper/Faster-Whisper é o padrão. Alinhamento Forçado (MMS) para alta precisão.
+- **Imagem/Video:** Se a IA sugerir Kling para animação de personagem consistente, EXIJA o uso de IP-Adapter FaceID no ComfyUI para manter a identidade visual.
+- **Decisão de Mercado:** Se a IA sugerir um formato, EXIJA o 'Score de Oportunidade' (Volume de Busca x Concorrência x RPM) antes de aprovar.
