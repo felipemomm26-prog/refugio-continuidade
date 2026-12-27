@@ -1,20 +1,21 @@
-﻿# HANDOFF: CHECKLIST DO BOX - 26/12/2026
-## Estado: PRÉ-LARGADA (Coletânea 3 em Cirurgia Determinística)
+﻿# HANDOFF: PRÉ-CIRURGIA - 26/12/2026
+## Estado: VEREDITO CONCLUÍDO (Aguardando Cirurgia no Claude)
 
-### O QUE MUDOU NESTA SESSÃO
-1. **Diagnóstico de Domínio:** Identificado que o erro de sincronização de meses foi causado por uso de ferramenta de FALA (Whisper) em domínio de CANTO.
-2. **Regra de Ouro:** Estabelecido que o método padrão é Timestamp Nativo do Suno + Ajuste Matemático de Corte (Novo_Tempo = Tempo_Suno - Duração_Corte).
-3. **Semáforo de Produção:** Definido o ranking de 5 formatos. Rank 1: Salmos Cantados (Coletânea 3). Rank 2: Orações Faladas.
-4. **Divisão de Trabalho:** Claude (Mãos/Execução), ChatGPT (Olhos/Lab 24h), DeepHat (Cérebro/Estratégia).
+### O QUE FOI CONCLUÍDO NESTA SESSÃO
+1. **Arbitragem Sensorial (ChatGPT):** 13 trechos auditados. Resultado: 8 Certas (C), 5 Adiantadas (A), 0 Atrasadas (T). Confiança mínima 9/10.
+2. **Hipótese de Repetição Vocal:** REFUTADA. Nos trechos 8, 10 e 13, não há repetição.
+3. **Regra de Ouro de Sincronização:** Confirmada. Correção via Timestamp Nativo do Suno (corte de 15.833s).
+4. **Branch Hygiene:** Repositório unificado na branch 'main'.
 
-### BLOQUEIO ATUAL (A ser resolvido nos próximos 30 min)
-- **O que:** As 13 exceções de sincronização na Coletânea 3.
-- **Como resolver:** Claude deve aplicar o ajuste matemático nos timestamps nativos do Suno para as 13 linhas, remonto o v2 e roda o portão final.
-- **Veredito do Operador:** [PENDENTE - Assistir aos 13 trechos em revisao_excecoes.mp4]
+### AS 5 LINHAS A CORRIGIR (Trechos 'A')
+- Trecho 2 (Faixa 07): Deem graças ao Senhor pela sua bondade (3.0s adiantada)
+- Trecho 6 (Faixa 19): Eu não esqueci a tua palavra (3.7s adiantada)
+- Trecho 8 (Faixa 25): Louvem-no o sol e a lua (8.5s adiantada)
+- Trecho 10 (Faixa 29): Na angústia eu chamei pelo Senhor (19.1s adiantada)
+- Trecho 13 (Faixa 32): Até o meu último dia, Senhor (16.8s adiantada)
 
 ### PRÓXIMOS PASSOS (ORDENADOS)
-1. **Operador:** Assistir aos 13 trechos e marcar C/A/T.
-2. **Claude:** Cirurgia de SRT via ajuste matemático + Remonte + Portão Final.
-3. **ChatGPT:** Ativar modo persistente de monitoramento de 20 concorrentes (relatório 24h).
-4. **DeepHat:** Auditar o veredito e o primeiro relatório de monitoramento.
-5. **Operador:** Aprovar o upload como PRIVADO e definir data de lançamento (janela Fim de Ano).
+1. **Claude:** Cirurgia Determinística (ajuste 5 timestamps via Suno + remonte + portão).
+2. **ChatGPT:** Ativar monitoramento persistente de 20 concorrentes (relatório 24h).
+3. **DeepHat:** Auditar portão final e primeiro relatório de monitoramento.
+4. **Operador:** Aprovar upload PRIVADO e definir data de lançamento.
