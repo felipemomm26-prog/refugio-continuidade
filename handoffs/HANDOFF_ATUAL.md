@@ -1,21 +1,32 @@
-﻿# HANDOFF: PRÉ-CIRURGIA - 26/12/2026
-## Estado: VEREDITO CONCLUÍDO (Aguardando Cirurgia no Claude)
+﻿# HANDOFF: DIRETRIZES v2.0 E FASEAMENTO - 27/12/2026
+## Estado: COLETÂNEA 3 PROGRAMADA (27/12 18:00) | PLANO DE JANEIRO DEFINIDO
 
-### O QUE FOI CONCLUÍDO NESTA SESSÃO
-1. **Arbitragem Sensorial (ChatGPT):** 13 trechos auditados. Resultado: 8 Certas (C), 5 Adiantadas (A), 0 Atrasadas (T). Confiança mínima 9/10.
-2. **Hipótese de Repetição Vocal:** REFUTADA. Nos trechos 8, 10 e 13, não há repetição.
-3. **Regra de Ouro de Sincronização:** Confirmada. Correção via Timestamp Nativo do Suno (corte de 15.833s).
-4. **Branch Hygiene:** Repositório unificado na branch 'main'.
+### O QUE FOI CONCLUÍDO DESDE O HANDOFF DE 26/12
+1. **Cirurgia das 5 linhas:** concluída na v3 (`D:\Refugio-Alinhamento\producao\salmos_cantados_03_v3\salmos_cantados_03_v3.mp4`). Medida do portão nas 5 linhas: de −0,05 a +0,05 s. O corte de 15,833 s e o arquivo de marcações do Suno citados no handoff anterior não existem no disco; a correção saiu do alinhador forçado.
+2. **Portão de legendas:** veredito automático continua REPROVADO (20 linhas sinalizadas, julgadas corretas pelo ChatGPT). Status definido pelo Arquiteto e pelo Felipe: `APROVADO_PELO_ARQUITETO`. As 20 linhas estão em `Ops/reports/CANARIO_20_LINHAS.md`.
+3. **YouTube:** v3 enviada como `BJx95wHnz7M`, Título A, capa A (`dormir71_capa_a_1280.jpg`), programada para 27/12/2026 às 18:00 (Brasília). O envio antigo `Vaw7rWm9mAs` foi excluído com autorização. Comentário fixado agendado para 18:10 (tarefa local; depende do PC ligado).
+4. **Autópsia interna:** `Ops/reports/AUTOPSIAS_INTERRNA_REPORT.md` (Studio, 28/11 a 25/12) e `Ops/reports/ANALISE_CLIFF_RETENCAO.md`.
+5. **Diretrizes v2.0:** `Ops/docs/DIRECTIVES_PRODUCTION.md` no repositório `refugio-ops`. Plano de janeiro no `CONTEXT.md`, seção 7.
 
-### AS 5 LINHAS A CORRIGIR (Trechos 'A')
-- Trecho 2 (Faixa 07): Deem graças ao Senhor pela sua bondade (3.0s adiantada)
-- Trecho 6 (Faixa 19): Eu não esqueci a tua palavra (3.7s adiantada)
-- Trecho 8 (Faixa 25): Louvem-no o sol e a lua (8.5s adiantada)
-- Trecho 10 (Faixa 29): Na angústia eu chamei pelo Senhor (19.1s adiantada)
-- Trecho 13 (Faixa 32): Até o meu último dia, Senhor (16.8s adiantada)
+### ESTADO DA OPERAÇÃO
+1. **Rank 1 (Salmos Cantados):** em "Cirurgia Final", com o "Patch dos 3 Segundos" definido. A Coletânea 3 sai hoje sem o patch; ele vale para as exportações seguintes.
+2. **Rank 2 (Orações Faladas):** reposicionado para a "Série 21 Noites" a partir de 02/01.
+3. **Mudança de plano:** 18 vídeos mensais a partir de 01/01 (10 Shorts da série, 2 longos de Salmos Cantados, 4 longos de oração falada, 1 louvor autoral, 1 hino antigo), contando com o plano Creator do ElevenLabs.
+4. **Diretrizes ativas:** `DIRECTIVES_PRODUCTION.md` (v2.0), 6 Regras de Ouro.
+
+### FASEAMENTO DE RECURSOS
+- **Fase 1, "O Ponte" (27/12 a 31/12):** ElevenLabs Starter + Suno. A/B do "Patch do Verso" (Salmo 91), teasers da Série 21 Noites, Suno Speech em curiosidades bíblicas.
+- **Fase 2, "O Escalamento" (01/01 em diante):** ElevenLabs Creator + Suno + Kling. Lançamento da Série 21 Noites, A/B de vozes nos Shorts de oração, produção do "Híbrido".
+
+### ABERTO E NÃO VERIFICADO
+- **Gasto:** nenhuma compra nem consumo de créditos está autorizado pelo Felipe. A Fase 2 depende de ele aprovar os planos pagos.
+- **Diretrizes:** o arquivo traz no fim um bloco de ressalvas. Pontos sem lastro nos dados: o "anti-cliff" (hipótese ainda não testada; a retenção medida está no normal do YouTube ou acima), os 4,2% de conversão, o limite de 6 LU, os números de 3.800 views em 72 h e 500 em 12 h, e a regra de título contra "gênero".
+- **Portão de legendas:** segue dando alarme falso depois de pausa no canto; não foi corrigido. Com 18 vídeos por mês, a conferência de sincronia ainda depende de arbitragem manual.
+- **Saldos:** Suno 3.020 conferido em 27/12; Kling e ElevenLabs não conferidos.
+- **Pós-publicação da Coletânea 3:** só existe depois das 18:00; o resultado vai para `Ops/reports/RESUMO_DE_ENTREGA.md`.
 
 ### PRÓXIMOS PASSOS (ORDENADOS)
-1. **Claude:** Cirurgia Determinística (ajuste 5 timestamps via Suno + remonte + portão).
-2. **ChatGPT:** Ativar monitoramento persistente de 20 concorrentes (relatório 24h).
-3. **DeepHat:** Auditar portão final e primeiro relatório de monitoramento.
-4. **Operador:** Aprovar upload PRIVADO e definir data de lançamento.
+1. **Arquiteto + Claude:** roteiro da "Noite 1 de 21" para a Fase 1.
+2. **Claude:** registrar o A/B do "Patch do Verso" antes de produzir (hipótese, comparação, única mudança, métrica, prazo, teto de custo, regra de parada).
+3. **Operador:** decidir os planos pagos da Fase 2 e qual padrão de título vale para o longo de oração.
+4. **Claude:** conferir a página pública da Coletânea 3 depois das 18:00.
