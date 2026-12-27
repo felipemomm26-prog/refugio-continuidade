@@ -1,5 +1,5 @@
 ﻿# HANDOFF: DIRETRIZES v2.0 E FASEAMENTO - 27/12/2026
-## Estado: COLETÂNEA 3 PROGRAMADA (27/12 18:00) | PLANO DE JANEIRO DEFINIDO
+## Estado: COLETÂNEA 3 PROGRAMADA (27/12 18:00) | PLANO DE JANEIRO DEFINIDO | NOITE 1: PRIVADO_AGUARDANDO_LIBERACAO
 
 ### O QUE FOI CONCLUÍDO DESDE O HANDOFF DE 26/12
 1. **Cirurgia das 5 linhas:** concluída na v3 (`D:\Refugio-Alinhamento\producao\salmos_cantados_03_v3\salmos_cantados_03_v3.mp4`). Medida do portão nas 5 linhas: de −0,05 a +0,05 s. O corte de 15,833 s e o arquivo de marcações do Suno citados no handoff anterior não existem no disco; a correção saiu do alinhador forçado.
@@ -8,11 +8,18 @@
 4. **Autópsia interna:** `Ops/reports/AUTOPSIAS_INTERRNA_REPORT.md` (Studio, 28/11 a 25/12) e `Ops/reports/ANALISE_CLIFF_RETENCAO.md`.
 5. **Diretrizes v2.0:** `Ops/docs/DIRECTIVES_PRODUCTION.md` no repositório `refugio-ops`. Plano de janeiro no `CONTEXT.md`, seção 7.
 
+### NOITE 1 DE 21 (SHORT CANTADO) - STATUS: `PRIVADO_AGUARDANDO_LIBERACAO`
+- **Ativo de Teste Ativo:** https://youtube.com/shorts/FkhZvOdkhTg (`video_id` `FkhZvOdkhTg`), enviado em 27/12 como privado. Título: `Noite 1 de 21: A Paz que Guarda a sua Casa 🌙`.
+- **O que é:** Short cantado em loop, 31,7 s, tomada 1 do Suno, imagem nova (Jesus na porta da casa à noite). Sincronia medida no MP4 final: cada frase aparece de 0,27 a 0,30 s antes de ser cantada. Arquivos em `D:\Refugio\noite1_cantada`; registro completo em `Ops/reports/ROTEIRO_NOITE1_21.md`.
+- **Teste registrado:** seção 7 de `Ops/docs/DIRECTIVES_PRODUCTION.md` (v2.2, commit `1a723f9` no `refugio-ops`, enviado ao GitHub), com as ressalvas no fim do arquivo.
+- **Falta para liberar:** o Felipe assistir e autorizar a publicação; não há data. O comentário fixado é rascunho. O Short falado da Noite 1 (braço de comparação) e o longo da Noite 1 não existem.
+- **Radar:** o arquivo `config/radar_logic.yaml` não existe. O Radar (`monitor.py`, pasta `monitoramento` do Codex) coleta 20 canais concorrentes pelo feed público e não inclui o canal Refúgio: nenhum vídeo nosso está no `seed.json` nem no `estado.json`, nem este nem a Coletânea 3. Vídeo privado não aparece em coleta pública. Os dados do próprio canal vêm da API (`audiencia.py`), que está recusando o acesso (`invalid_grant`, no relatório de 24 h de 27/12) até o Felipe renovar a autorização.
+
 ### ESTADO DA OPERAÇÃO
 1. **Rank 1 (Salmos Cantados):** em "Cirurgia Final", com o "Patch dos 3 Segundos" definido. A Coletânea 3 sai hoje sem o patch; ele vale para as exportações seguintes.
 2. **Rank 2 (Orações Faladas):** reposicionado para a "Série 21 Noites" a partir de 02/01.
 3. **Mudança de plano:** 18 vídeos mensais a partir de 01/01 (10 Shorts da série, 2 longos de Salmos Cantados, 4 longos de oração falada, 1 louvor autoral, 1 hino antigo), contando com o plano Creator do ElevenLabs.
-4. **Diretrizes ativas:** `DIRECTIVES_PRODUCTION.md` (v2.0), 6 Regras de Ouro.
+4. **Diretrizes ativas:** `DIRECTIVES_PRODUCTION.md` (v2.2), 6 Regras de Ouro e a seção 7 (experimento cantado x falado).
 
 ### FASEAMENTO DE RECURSOS
 - **Fase 1, "O Ponte" (27/12 a 31/12):** ElevenLabs Starter + Suno. A/B do "Patch do Verso" (Salmo 91), teasers da Série 21 Noites, Suno Speech em curiosidades bíblicas.
@@ -22,11 +29,11 @@
 - **Gasto:** nenhuma compra nem consumo de créditos está autorizado pelo Felipe. A Fase 2 depende de ele aprovar os planos pagos.
 - **Diretrizes:** o arquivo traz no fim um bloco de ressalvas. Pontos sem lastro nos dados: o "anti-cliff" (hipótese ainda não testada; a retenção medida está no normal do YouTube ou acima), os 4,2% de conversão, o limite de 6 LU, os números de 3.800 views em 72 h e 500 em 12 h, e a regra de título contra "gênero".
 - **Portão de legendas:** segue dando alarme falso depois de pausa no canto; não foi corrigido. Com 18 vídeos por mês, a conferência de sincronia ainda depende de arbitragem manual.
-- **Saldos:** Suno 3.020 conferido em 27/12; Kling e ElevenLabs não conferidos.
+- **Saldos:** lidos nas contas em 27/12: Suno 2.990 créditos (depois de 10 da voz falada e 10 do cantado) e 50 downloads; ElevenLabs 136 créditos (Starter, renova em 04/01). Kling não conferido.
 - **Pós-publicação da Coletânea 3:** só existe depois das 18:00; o resultado vai para `Ops/reports/RESUMO_DE_ENTREGA.md`.
 
 ### PRÓXIMOS PASSOS (ORDENADOS)
-1. **Arquiteto + Claude:** roteiro da "Noite 1 de 21" para a Fase 1.
+1. **Felipe:** assistir ao Short cantado da Noite 1 (privado) e decidir a publicação. O roteiro está em `Ops/reports/ROTEIRO_NOITE1_21.md`.
 2. **Claude:** registrar o A/B do "Patch do Verso" antes de produzir (hipótese, comparação, única mudança, métrica, prazo, teto de custo, regra de parada).
 3. **Operador:** decidir os planos pagos da Fase 2 e qual padrão de título vale para o longo de oração.
 4. **Claude:** conferir a página pública da Coletânea 3 depois das 18:00.
